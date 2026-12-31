@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #eaf2f8;background: url('data:image/webp;base64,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');
+}
+
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #1565c0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    background: transparent;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 8px 0;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background: #003c8f;
+}
+
+
+
+.main {
+    margin-left: 230px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.menu {
+    background: #1565c0;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+h1 {
+    color: red;
+    background: yellow;
+    font-size: 100px;
+    text-align: center;
+}
+
+.phone {
+    color: red;
+    font-size: 70px;
+    text-align: center;
+}
+
+.sidebar.close {
+    left: -230px;
+}
+
+.main.full {
+    margin-left: 0;
+}
+
+
+
+@media(max-width: 700px) {
+
+    .main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+    .phone {
+        font-size: 35px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar" id="sidebar">
+
+    <h2>ROBLOX</h2>
+
+    <a href="exam project.html">Home</a>
+
+    <a href="n.html">See Roblox Characters</a>
+
+    <a href="https://youtu.be/-5OOovmkJss?si=3hQix5SJd02WoE2S">
+    Roblox Studio YouTube
+    </a>
+
+    <a href="about.html">About</a>
+
+    <a href="contact.html">Contact</a>
+
+</div>
+
+<div class="main" id="main">
+
+<button class="menu" onclick="toggleMenu()">☰</button>
+
+<h1>Contact to us</h1>
+
+<h2 class="phone">1-888-858-2569</h2>
+
+</div>
+
+<script>
+
+function toggleMenu() {
+
+    document.getElementById("sidebar").classList.toggle("close");
+
+    document.getElementById("main").classList.toggle("full");
+
+}
+
+</script>
+
+</body>
+</html>
